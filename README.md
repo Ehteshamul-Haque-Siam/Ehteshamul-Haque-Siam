@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Ehteshamul Haque Siam 👋
 
-<!--
-**Ehteshamul-Haque-Siam/Ehteshamul-Haque-Siam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer building business applications with **Laravel** and **React**.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Residents Forum](https://github.com/Ehteshamul-Haque-Siam/DN15no) | Registration portal for a residents' forum, with bKash payments, SMS and an admin dashboard | Laravel, Tailwind CSS, Alpine.js |
+| [QBix](https://github.com/Ehteshamul-Haque-Siam/Qbix) | Website for an IT solutions company | React, React Router, Bootstrap |
+| [Netflix UI clone](https://github.com/Ehteshamul-Haque-Siam/nfclone) | Front-end practice project | React, Vite |
+
+## Tech stack
+
+- **Back end:** PHP, Laravel, Node.js, Express
+- **Front end:** React, JavaScript, Blade, Tailwind CSS, Bootstrap
+- **Database:** MySQL
+- **Tools:** Git, Vite, Composer
